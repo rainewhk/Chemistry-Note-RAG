@@ -29,7 +29,7 @@ description: "Anyayay's Chemistry Note 的使用说明，包括如何浏览、�
 ## 如何下载 PDF？
 
 1. 顶部的菜单展开后的「下载」可以直接下载当前访问页的 PDF 文件。
-2. 点此链接下载全部章节的 PDF 文件合集: [下载 PDF](https://umami.seeridia.top/q/e8e52FUHV)。
+2. <CCPdfDownloadLink source="readme" fallback="/#pdf-download">下载全部章节的 PDF</CCPdfDownloadLink>。
 
 ## 发现错误？
 
@@ -53,6 +53,7 @@ description: "Anyayay's Chemistry Note 的使用说明，包括如何浏览、�
 <script setup>
 import { VPTeamMembers } from 'vitepress/theme'
 import { CCAppreciators, CCAppreciatePayments, CCFeedbackers } from '/.vitepress/theme/components'
+import CCPdfDownloadLink from '/.vitepress/theme/components/CCPdfDownloadLink.vue'
 
 import { useCommunity } from '/.vitepress/theme/composables/useCommunity'
 
@@ -5093,7 +5094,7 @@ description: "讨论化学品的合理使用，包括化肥与农药、药物如
 
       味精（谷氨酸钠）是常用的增味剂，最早是从海带中发现并提取的，现在主要通过淀粉发酵生产。
 
-      <img src="https://pic3.zhimg.com/80/v2-c029e03e626992e6aee03e9b2a6e8b2e_720w.webp" />
+      <img src="./images/7.3.png" alt="谷氨酸钠的结构式" />
 
       > 谷氨酸钠（可以不画出立体结构）
 
